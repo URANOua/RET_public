@@ -1,0 +1,31 @@
+# === SECRET / CONFIG ===
+.env
+*.env
+secrets/
+keys/
+*.key
+*.pem
+
+# === PYTHON ===
+__pycache__/
+*.pyc
+
+# === DATA / EXPORTS ===
+data/
+_archive/
+*.csv
+*.json
+*.zip
+*.tar.gz
+
+# === MEDIA ===
+*.mp4
+*.gif
+*.png
+*.jpg
+
+# === SYSTEM ===
+.DS_Store
+*.log
+*.db
+*.sqlite3
